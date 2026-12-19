@@ -1,0 +1,27 @@
+{
+  "name": "Lodestone",
+  "version": "0.1.0",
+  "execution_profiles": [
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": [
+        "illumina"
+      ]
+    },
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": [
+        "ont"
+      ]
+    },
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": [
+        "hifi"
+      ]
+    }
+  ]
+}
